@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "title": "Keep the room cool",
+    "summary": "A bedroom between 16 and 20 \u00b0C helps children fall asleep faster and stay asleep longer.",
+    "category": "Room",
+    "imageUrl": "https://picsum.photos/seed/owlmum1/800/450"
+  },
+  {
+    "id": 2,
+    "title": "Humidity matters",
+    "summary": "Aim for 40\u201360% humidity. Dry air irritates noses; damp air encourages mould.",
+    "category": "Room",
+    "imageUrl": "https://picsum.photos/seed/owlmum2/800/450"
+  },
+  {
+    "id": 3,
+    "title": "Same time every night",
+    "summary": "A regular bedtime, even at weekends, keeps your child's body clock steady.",
+    "category": "Routine",
+    "imageUrl": "https://picsum.photos/seed/owlmum3/800/450"
+  },
+  {
+    "id": 4,
+    "title": "Screens off an hour before bed",
+    "summary": "Blue light from tablets and TVs delays the sleep hormone melatonin.",
+    "category": "Routine",
+    "imageUrl": "https://picsum.photos/seed/owlmum4/800/450"
+  },
+  {
+    "id": 5,
+    "title": "Calm bedtime story",
+    "summary": "Ten quiet minutes of reading signals to the brain that the day is ending.",
+    "category": "Routine",
+    "imageUrl": "https://picsum.photos/seed/owlmum5/800/450"
+  },
+  {
+    "id": 6,
+    "title": "Layer, don't overheat",
+    "summary": "Use light layers of bedding so you can add or remove one as the night temperature changes.",
+    "category": "Comfort",
+    "imageUrl": "https://picsum.photos/seed/owlmum6/800/450"
+  },
+  {
+    "id": 7,
+    "title": "Night light, not bright light",
+    "summary": "A dim warm night light reassures children without waking them fully.",
+    "category": "Comfort",
+    "imageUrl": "https://picsum.photos/seed/owlmum7/800/450"
+  },
+  {
+    "id": 8,
+    "title": "Ventilate before bed",
+    "summary": "Open a window for 10 minutes in the evening to refresh the air in the room.",
+    "category": "Safety",
+    "imageUrl": "https://picsum.photos/seed/owlmum8/800/450"
+  },
+  {
+    "id": 9,
+    "title": "Heaters away from the bed",
+    "summary": "Keep portable heaters at a safe distance and never cover them.",
+    "category": "Safety",
+    "imageUrl": "https://picsum.photos/seed/owlmum9/800/450"
+  }
+]

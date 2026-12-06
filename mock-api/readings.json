@@ -1,0 +1,973 @@
+{
+  "deviceId": "owlmum-pi5-01",
+  "room": "Kids' bedroom",
+  "sensor": "DHT22",
+  "readings": [
+    {
+      "id": 1,
+      "timestamp": "2026-11-29T20:00:00",
+      "temperatureC": 19.0,
+      "humidity": 48.9
+    },
+    {
+      "id": 2,
+      "timestamp": "2026-11-29T20:30:00",
+      "temperatureC": 18.9,
+      "humidity": 50.9
+    },
+    {
+      "id": 3,
+      "timestamp": "2026-11-29T21:00:00",
+      "temperatureC": 18.9,
+      "humidity": 50.2
+    },
+    {
+      "id": 4,
+      "timestamp": "2026-11-29T21:30:00",
+      "temperatureC": 18.9,
+      "humidity": 47.3
+    },
+    {
+      "id": 5,
+      "timestamp": "2026-11-29T22:00:00",
+      "temperatureC": 18.8,
+      "humidity": 47.2
+    },
+    {
+      "id": 6,
+      "timestamp": "2026-11-29T22:30:00",
+      "temperatureC": 18.5,
+      "humidity": 47.4
+    },
+    {
+      "id": 7,
+      "timestamp": "2026-11-29T23:00:00",
+      "temperatureC": 18.9,
+      "humidity": 49.5
+    },
+    {
+      "id": 8,
+      "timestamp": "2026-11-29T23:30:00",
+      "temperatureC": 18.4,
+      "humidity": 47.7
+    },
+    {
+      "id": 9,
+      "timestamp": "2026-11-30T00:00:00",
+      "temperatureC": 18.7,
+      "humidity": 50.8
+    },
+    {
+      "id": 10,
+      "timestamp": "2026-11-30T00:30:00",
+      "temperatureC": 18.3,
+      "humidity": 50.5
+    },
+    {
+      "id": 11,
+      "timestamp": "2026-11-30T01:00:00",
+      "temperatureC": 18.0,
+      "humidity": 52.9
+    },
+    {
+      "id": 12,
+      "timestamp": "2026-11-30T01:30:00",
+      "temperatureC": 18.1,
+      "humidity": 52.2
+    },
+    {
+      "id": 13,
+      "timestamp": "2026-11-30T02:00:00",
+      "temperatureC": 17.9,
+      "humidity": 47.9
+    },
+    {
+      "id": 14,
+      "timestamp": "2026-11-30T02:30:00",
+      "temperatureC": 18.2,
+      "humidity": 48.9
+    },
+    {
+      "id": 15,
+      "timestamp": "2026-11-30T03:00:00",
+      "temperatureC": 18.0,
+      "humidity": 48.1
+    },
+    {
+      "id": 16,
+      "timestamp": "2026-11-30T03:30:00",
+      "temperatureC": 17.8,
+      "humidity": 50.8
+    },
+    {
+      "id": 17,
+      "timestamp": "2026-11-30T04:00:00",
+      "temperatureC": 17.5,
+      "humidity": 50.3
+    },
+    {
+      "id": 18,
+      "timestamp": "2026-11-30T04:30:00",
+      "temperatureC": 17.5,
+      "humidity": 47.4
+    },
+    {
+      "id": 19,
+      "timestamp": "2026-11-30T05:00:00",
+      "temperatureC": 17.5,
+      "humidity": 51.1
+    },
+    {
+      "id": 20,
+      "timestamp": "2026-11-30T05:30:00",
+      "temperatureC": 17.5,
+      "humidity": 48.9
+    },
+    {
+      "id": 21,
+      "timestamp": "2026-11-30T06:00:00",
+      "temperatureC": 17.3,
+      "humidity": 49.7
+    },
+    {
+      "id": 22,
+      "timestamp": "2026-11-30T06:30:00",
+      "temperatureC": 17.4,
+      "humidity": 51.8
+    },
+    {
+      "id": 23,
+      "timestamp": "2026-11-30T07:00:00",
+      "temperatureC": 17.3,
+      "humidity": 48.5
+    },
+    {
+      "id": 24,
+      "timestamp": "2026-11-30T20:00:00",
+      "temperatureC": 19.4,
+      "humidity": 50.2
+    },
+    {
+      "id": 25,
+      "timestamp": "2026-11-30T20:30:00",
+      "temperatureC": 19.0,
+      "humidity": 51.4
+    },
+    {
+      "id": 26,
+      "timestamp": "2026-11-30T21:00:00",
+      "temperatureC": 18.8,
+      "humidity": 52.9
+    },
+    {
+      "id": 27,
+      "timestamp": "2026-11-30T21:30:00",
+      "temperatureC": 19.1,
+      "humidity": 49.5
+    },
+    {
+      "id": 28,
+      "timestamp": "2026-11-30T22:00:00",
+      "temperatureC": 18.8,
+      "humidity": 47.9
+    },
+    {
+      "id": 29,
+      "timestamp": "2026-11-30T22:30:00",
+      "temperatureC": 18.9,
+      "humidity": 47.2
+    },
+    {
+      "id": 30,
+      "timestamp": "2026-11-30T23:00:00",
+      "temperatureC": 18.7,
+      "humidity": 51.6
+    },
+    {
+      "id": 31,
+      "timestamp": "2026-11-30T23:30:00",
+      "temperatureC": 18.5,
+      "humidity": 52.3
+    },
+    {
+      "id": 32,
+      "timestamp": "2026-12-01T00:00:00",
+      "temperatureC": 18.5,
+      "humidity": 51.2
+    },
+    {
+      "id": 33,
+      "timestamp": "2026-12-01T00:30:00",
+      "temperatureC": 18.4,
+      "humidity": 50.5
+    },
+    {
+      "id": 34,
+      "timestamp": "2026-12-01T01:00:00",
+      "temperatureC": 18.6,
+      "humidity": 52.0
+    },
+    {
+      "id": 35,
+      "timestamp": "2026-12-01T01:30:00",
+      "temperatureC": 18.3,
+      "humidity": 49.8
+    },
+    {
+      "id": 36,
+      "timestamp": "2026-12-01T02:00:00",
+      "temperatureC": 18.2,
+      "humidity": 47.4
+    },
+    {
+      "id": 37,
+      "timestamp": "2026-12-01T02:30:00",
+      "temperatureC": 18.3,
+      "humidity": 50.9
+    },
+    {
+      "id": 38,
+      "timestamp": "2026-12-01T03:00:00",
+      "temperatureC": 17.8,
+      "humidity": 51.9
+    },
+    {
+      "id": 39,
+      "timestamp": "2026-12-01T03:30:00",
+      "temperatureC": 18.0,
+      "humidity": 49.3
+    },
+    {
+      "id": 40,
+      "timestamp": "2026-12-01T04:00:00",
+      "temperatureC": 17.7,
+      "humidity": 47.1
+    },
+    {
+      "id": 41,
+      "timestamp": "2026-12-01T04:30:00",
+      "temperatureC": 17.4,
+      "humidity": 48.0
+    },
+    {
+      "id": 42,
+      "timestamp": "2026-12-01T05:00:00",
+      "temperatureC": 17.7,
+      "humidity": 47.4
+    },
+    {
+      "id": 43,
+      "timestamp": "2026-12-01T05:30:00",
+      "temperatureC": 17.3,
+      "humidity": 47.8
+    },
+    {
+      "id": 44,
+      "timestamp": "2026-12-01T06:00:00",
+      "temperatureC": 17.6,
+      "humidity": 49.3
+    },
+    {
+      "id": 45,
+      "timestamp": "2026-12-01T06:30:00",
+      "temperatureC": 17.3,
+      "humidity": 47.5
+    },
+    {
+      "id": 46,
+      "timestamp": "2026-12-01T07:00:00",
+      "temperatureC": 17.5,
+      "humidity": 50.3
+    },
+    {
+      "id": 47,
+      "timestamp": "2026-12-01T20:00:00",
+      "temperatureC": 19.4,
+      "humidity": 51.9
+    },
+    {
+      "id": 48,
+      "timestamp": "2026-12-01T20:30:00",
+      "temperatureC": 19.1,
+      "humidity": 48.7
+    },
+    {
+      "id": 49,
+      "timestamp": "2026-12-01T21:00:00",
+      "temperatureC": 19.3,
+      "humidity": 49.2
+    },
+    {
+      "id": 50,
+      "timestamp": "2026-12-01T21:30:00",
+      "temperatureC": 18.7,
+      "humidity": 52.7
+    },
+    {
+      "id": 51,
+      "timestamp": "2026-12-01T22:00:00",
+      "temperatureC": 18.7,
+      "humidity": 48.1
+    },
+    {
+      "id": 52,
+      "timestamp": "2026-12-01T22:30:00",
+      "temperatureC": 18.7,
+      "humidity": 48.4
+    },
+    {
+      "id": 53,
+      "timestamp": "2026-12-01T23:00:00",
+      "temperatureC": 18.5,
+      "humidity": 50.5
+    },
+    {
+      "id": 54,
+      "timestamp": "2026-12-01T23:30:00",
+      "temperatureC": 18.5,
+      "humidity": 47.0
+    },
+    {
+      "id": 55,
+      "timestamp": "2026-12-02T00:00:00",
+      "temperatureC": 18.5,
+      "humidity": 49.2
+    },
+    {
+      "id": 56,
+      "timestamp": "2026-12-02T00:30:00",
+      "temperatureC": 18.5,
+      "humidity": 52.7
+    },
+    {
+      "id": 57,
+      "timestamp": "2026-12-02T01:00:00",
+      "temperatureC": 18.4,
+      "humidity": 50.1
+    },
+    {
+      "id": 58,
+      "timestamp": "2026-12-02T01:30:00",
+      "temperatureC": 17.9,
+      "humidity": 51.1
+    },
+    {
+      "id": 59,
+      "timestamp": "2026-12-02T02:00:00",
+      "temperatureC": 16.0,
+      "humidity": 52.4
+    },
+    {
+      "id": 60,
+      "timestamp": "2026-12-02T02:30:00",
+      "temperatureC": 15.4,
+      "humidity": 51.8
+    },
+    {
+      "id": 61,
+      "timestamp": "2026-12-02T03:00:00",
+      "temperatureC": 15.4,
+      "humidity": 47.6
+    },
+    {
+      "id": 62,
+      "timestamp": "2026-12-02T03:30:00",
+      "temperatureC": 15.1,
+      "humidity": 47.4
+    },
+    {
+      "id": 63,
+      "timestamp": "2026-12-02T04:00:00",
+      "temperatureC": 14.9,
+      "humidity": 49.0
+    },
+    {
+      "id": 64,
+      "timestamp": "2026-12-02T04:30:00",
+      "temperatureC": 15.2,
+      "humidity": 47.9
+    },
+    {
+      "id": 65,
+      "timestamp": "2026-12-02T05:00:00",
+      "temperatureC": 15.9,
+      "humidity": 47.2
+    },
+    {
+      "id": 66,
+      "timestamp": "2026-12-02T05:30:00",
+      "temperatureC": 15.3,
+      "humidity": 47.9
+    },
+    {
+      "id": 67,
+      "timestamp": "2026-12-02T06:00:00",
+      "temperatureC": 15.5,
+      "humidity": 49.2
+    },
+    {
+      "id": 68,
+      "timestamp": "2026-12-02T06:30:00",
+      "temperatureC": 15.5,
+      "humidity": 53.0
+    },
+    {
+      "id": 69,
+      "timestamp": "2026-12-02T07:00:00",
+      "temperatureC": 17.0,
+      "humidity": 47.5
+    },
+    {
+      "id": 70,
+      "timestamp": "2026-12-02T20:00:00",
+      "temperatureC": 19.1,
+      "humidity": 49.1
+    },
+    {
+      "id": 71,
+      "timestamp": "2026-12-02T20:30:00",
+      "temperatureC": 18.9,
+      "humidity": 52.0
+    },
+    {
+      "id": 72,
+      "timestamp": "2026-12-02T21:00:00",
+      "temperatureC": 19.3,
+      "humidity": 47.1
+    },
+    {
+      "id": 73,
+      "timestamp": "2026-12-02T21:30:00",
+      "temperatureC": 18.7,
+      "humidity": 50.2
+    },
+    {
+      "id": 74,
+      "timestamp": "2026-12-02T22:00:00",
+      "temperatureC": 18.6,
+      "humidity": 50.3
+    },
+    {
+      "id": 75,
+      "timestamp": "2026-12-02T22:30:00",
+      "temperatureC": 19.0,
+      "humidity": 50.2
+    },
+    {
+      "id": 76,
+      "timestamp": "2026-12-02T23:00:00",
+      "temperatureC": 18.8,
+      "humidity": 52.2
+    },
+    {
+      "id": 77,
+      "timestamp": "2026-12-02T23:30:00",
+      "temperatureC": 18.5,
+      "humidity": 48.6
+    },
+    {
+      "id": 78,
+      "timestamp": "2026-12-03T00:00:00",
+      "temperatureC": 18.6,
+      "humidity": 48.0
+    },
+    {
+      "id": 79,
+      "timestamp": "2026-12-03T00:30:00",
+      "temperatureC": 18.6,
+      "humidity": 50.2
+    },
+    {
+      "id": 80,
+      "timestamp": "2026-12-03T01:00:00",
+      "temperatureC": 18.1,
+      "humidity": 49.0
+    },
+    {
+      "id": 81,
+      "timestamp": "2026-12-03T01:30:00",
+      "temperatureC": 18.5,
+      "humidity": 51.9
+    },
+    {
+      "id": 82,
+      "timestamp": "2026-12-03T02:00:00",
+      "temperatureC": 18.3,
+      "humidity": 52.1
+    },
+    {
+      "id": 83,
+      "timestamp": "2026-12-03T02:30:00",
+      "temperatureC": 18.2,
+      "humidity": 51.9
+    },
+    {
+      "id": 84,
+      "timestamp": "2026-12-03T03:00:00",
+      "temperatureC": 18.0,
+      "humidity": 48.4
+    },
+    {
+      "id": 85,
+      "timestamp": "2026-12-03T03:30:00",
+      "temperatureC": 17.6,
+      "humidity": 49.1
+    },
+    {
+      "id": 86,
+      "timestamp": "2026-12-03T04:00:00",
+      "temperatureC": 17.6,
+      "humidity": 47.2
+    },
+    {
+      "id": 87,
+      "timestamp": "2026-12-03T04:30:00",
+      "temperatureC": 17.8,
+      "humidity": 48.6
+    },
+    {
+      "id": 88,
+      "timestamp": "2026-12-03T05:00:00",
+      "temperatureC": 17.5,
+      "humidity": 52.7
+    },
+    {
+      "id": 89,
+      "timestamp": "2026-12-03T05:30:00",
+      "temperatureC": 17.8,
+      "humidity": 52.6
+    },
+    {
+      "id": 90,
+      "timestamp": "2026-12-03T06:00:00",
+      "temperatureC": 17.3,
+      "humidity": 52.7
+    },
+    {
+      "id": 91,
+      "timestamp": "2026-12-03T06:30:00",
+      "temperatureC": 17.1,
+      "humidity": 48.3
+    },
+    {
+      "id": 92,
+      "timestamp": "2026-12-03T07:00:00",
+      "temperatureC": 17.0,
+      "humidity": 48.2
+    },
+    {
+      "id": 93,
+      "timestamp": "2026-12-03T20:00:00",
+      "temperatureC": 21.9,
+      "humidity": 50.7
+    },
+    {
+      "id": 94,
+      "timestamp": "2026-12-03T20:30:00",
+      "temperatureC": 21.7,
+      "humidity": 49.9
+    },
+    {
+      "id": 95,
+      "timestamp": "2026-12-03T21:00:00",
+      "temperatureC": 21.8,
+      "humidity": 47.5
+    },
+    {
+      "id": 96,
+      "timestamp": "2026-12-03T21:30:00",
+      "temperatureC": 21.6,
+      "humidity": 51.7
+    },
+    {
+      "id": 97,
+      "timestamp": "2026-12-03T22:00:00",
+      "temperatureC": 21.5,
+      "humidity": 48.1
+    },
+    {
+      "id": 98,
+      "timestamp": "2026-12-03T22:30:00",
+      "temperatureC": 21.7,
+      "humidity": 51.8
+    },
+    {
+      "id": 99,
+      "timestamp": "2026-12-03T23:00:00",
+      "temperatureC": 21.9,
+      "humidity": 49.4
+    },
+    {
+      "id": 100,
+      "timestamp": "2026-12-03T23:30:00",
+      "temperatureC": 20.9,
+      "humidity": 48.0
+    },
+    {
+      "id": 101,
+      "timestamp": "2026-12-04T00:00:00",
+      "temperatureC": 21.4,
+      "humidity": 52.4
+    },
+    {
+      "id": 102,
+      "timestamp": "2026-12-04T00:30:00",
+      "temperatureC": 21.9,
+      "humidity": 52.0
+    },
+    {
+      "id": 103,
+      "timestamp": "2026-12-04T01:00:00",
+      "temperatureC": 18.3,
+      "humidity": 49.1
+    },
+    {
+      "id": 104,
+      "timestamp": "2026-12-04T01:30:00",
+      "temperatureC": 17.9,
+      "humidity": 47.8
+    },
+    {
+      "id": 105,
+      "timestamp": "2026-12-04T02:00:00",
+      "temperatureC": 18.2,
+      "humidity": 52.8
+    },
+    {
+      "id": 106,
+      "timestamp": "2026-12-04T02:30:00",
+      "temperatureC": 18.3,
+      "humidity": 50.2
+    },
+    {
+      "id": 107,
+      "timestamp": "2026-12-04T03:00:00",
+      "temperatureC": 18.2,
+      "humidity": 49.6
+    },
+    {
+      "id": 108,
+      "timestamp": "2026-12-04T03:30:00",
+      "temperatureC": 17.7,
+      "humidity": 52.0
+    },
+    {
+      "id": 109,
+      "timestamp": "2026-12-04T04:00:00",
+      "temperatureC": 17.6,
+      "humidity": 48.5
+    },
+    {
+      "id": 110,
+      "timestamp": "2026-12-04T04:30:00",
+      "temperatureC": 17.7,
+      "humidity": 48.4
+    },
+    {
+      "id": 111,
+      "timestamp": "2026-12-04T05:00:00",
+      "temperatureC": 17.5,
+      "humidity": 48.6
+    },
+    {
+      "id": 112,
+      "timestamp": "2026-12-04T05:30:00",
+      "temperatureC": 17.7,
+      "humidity": 47.8
+    },
+    {
+      "id": 113,
+      "timestamp": "2026-12-04T06:00:00",
+      "temperatureC": 17.4,
+      "humidity": 49.1
+    },
+    {
+      "id": 114,
+      "timestamp": "2026-12-04T06:30:00",
+      "temperatureC": 17.6,
+      "humidity": 50.5
+    },
+    {
+      "id": 115,
+      "timestamp": "2026-12-04T07:00:00",
+      "temperatureC": 17.5,
+      "humidity": 49.5
+    },
+    {
+      "id": 116,
+      "timestamp": "2026-12-04T20:00:00",
+      "temperatureC": 19.2,
+      "humidity": 64.1
+    },
+    {
+      "id": 117,
+      "timestamp": "2026-12-04T20:30:00",
+      "temperatureC": 18.9,
+      "humidity": 63.8
+    },
+    {
+      "id": 118,
+      "timestamp": "2026-12-04T21:00:00",
+      "temperatureC": 18.8,
+      "humidity": 65.2
+    },
+    {
+      "id": 119,
+      "timestamp": "2026-12-04T21:30:00",
+      "temperatureC": 19.0,
+      "humidity": 64.9
+    },
+    {
+      "id": 120,
+      "timestamp": "2026-12-04T22:00:00",
+      "temperatureC": 18.9,
+      "humidity": 64.1
+    },
+    {
+      "id": 121,
+      "timestamp": "2026-12-04T22:30:00",
+      "temperatureC": 18.8,
+      "humidity": 62.4
+    },
+    {
+      "id": 122,
+      "timestamp": "2026-12-04T23:00:00",
+      "temperatureC": 18.8,
+      "humidity": 63.1
+    },
+    {
+      "id": 123,
+      "timestamp": "2026-12-04T23:30:00",
+      "temperatureC": 18.7,
+      "humidity": 64.2
+    },
+    {
+      "id": 124,
+      "timestamp": "2026-12-05T00:00:00",
+      "temperatureC": 18.5,
+      "humidity": 63.8
+    },
+    {
+      "id": 125,
+      "timestamp": "2026-12-05T00:30:00",
+      "temperatureC": 18.5,
+      "humidity": 64.0
+    },
+    {
+      "id": 126,
+      "timestamp": "2026-12-05T01:00:00",
+      "temperatureC": 18.3,
+      "humidity": 64.1
+    },
+    {
+      "id": 127,
+      "timestamp": "2026-12-05T01:30:00",
+      "temperatureC": 18.4,
+      "humidity": 64.8
+    },
+    {
+      "id": 128,
+      "timestamp": "2026-12-05T02:00:00",
+      "temperatureC": 18.2,
+      "humidity": 63.0
+    },
+    {
+      "id": 129,
+      "timestamp": "2026-12-05T02:30:00",
+      "temperatureC": 17.8,
+      "humidity": 65.4
+    },
+    {
+      "id": 130,
+      "timestamp": "2026-12-05T03:00:00",
+      "temperatureC": 17.7,
+      "humidity": 63.8
+    },
+    {
+      "id": 131,
+      "timestamp": "2026-12-05T03:30:00",
+      "temperatureC": 18.0,
+      "humidity": 62.3
+    },
+    {
+      "id": 132,
+      "timestamp": "2026-12-05T04:00:00",
+      "temperatureC": 17.6,
+      "humidity": 65.6
+    },
+    {
+      "id": 133,
+      "timestamp": "2026-12-05T04:30:00",
+      "temperatureC": 17.5,
+      "humidity": 64.6
+    },
+    {
+      "id": 134,
+      "timestamp": "2026-12-05T05:00:00",
+      "temperatureC": 17.4,
+      "humidity": 65.9
+    },
+    {
+      "id": 135,
+      "timestamp": "2026-12-05T05:30:00",
+      "temperatureC": 17.5,
+      "humidity": 63.6
+    },
+    {
+      "id": 136,
+      "timestamp": "2026-12-05T06:00:00",
+      "temperatureC": 17.2,
+      "humidity": 65.3
+    },
+    {
+      "id": 137,
+      "timestamp": "2026-12-05T06:30:00",
+      "temperatureC": 17.2,
+      "humidity": 64.1
+    },
+    {
+      "id": 138,
+      "timestamp": "2026-12-05T07:00:00",
+      "temperatureC": 17.4,
+      "humidity": 63.3
+    },
+    {
+      "id": 139,
+      "timestamp": "2026-12-05T20:00:00",
+      "temperatureC": 19.2,
+      "humidity": 47.1
+    },
+    {
+      "id": 140,
+      "timestamp": "2026-12-05T20:30:00",
+      "temperatureC": 18.8,
+      "humidity": 49.6
+    },
+    {
+      "id": 141,
+      "timestamp": "2026-12-05T21:00:00",
+      "temperatureC": 19.1,
+      "humidity": 49.0
+    },
+    {
+      "id": 142,
+      "timestamp": "2026-12-05T21:30:00",
+      "temperatureC": 18.7,
+      "humidity": 50.1
+    },
+    {
+      "id": 143,
+      "timestamp": "2026-12-05T22:00:00",
+      "temperatureC": 19.0,
+      "humidity": 52.9
+    },
+    {
+      "id": 144,
+      "timestamp": "2026-12-05T22:30:00",
+      "temperatureC": 18.5,
+      "humidity": 52.8
+    },
+    {
+      "id": 145,
+      "timestamp": "2026-12-05T23:00:00",
+      "temperatureC": 18.4,
+      "humidity": 48.6
+    },
+    {
+      "id": 146,
+      "timestamp": "2026-12-05T23:30:00",
+      "temperatureC": 18.4,
+      "humidity": 51.7
+    },
+    {
+      "id": 147,
+      "timestamp": "2026-12-06T00:00:00",
+      "temperatureC": 18.4,
+      "humidity": 47.8
+    },
+    {
+      "id": 148,
+      "timestamp": "2026-12-06T00:30:00",
+      "temperatureC": 18.6,
+      "humidity": 52.5
+    },
+    {
+      "id": 149,
+      "timestamp": "2026-12-06T01:00:00",
+      "temperatureC": 18.1,
+      "humidity": 48.6
+    },
+    {
+      "id": 150,
+      "timestamp": "2026-12-06T01:30:00",
+      "temperatureC": 18.3,
+      "humidity": 52.5
+    },
+    {
+      "id": 151,
+      "timestamp": "2026-12-06T02:00:00",
+      "temperatureC": 17.9,
+      "humidity": 51.2
+    },
+    {
+      "id": 152,
+      "timestamp": "2026-12-06T02:30:00",
+      "temperatureC": 18.1,
+      "humidity": 47.3
+    },
+    {
+      "id": 153,
+      "timestamp": "2026-12-06T03:00:00",
+      "temperatureC": 17.7,
+      "humidity": 49.6
+    },
+    {
+      "id": 154,
+      "timestamp": "2026-12-06T03:30:00",
+      "temperatureC": 17.9,
+      "humidity": 52.6
+    },
+    {
+      "id": 155,
+      "timestamp": "2026-12-06T04:00:00",
+      "temperatureC": 17.5,
+      "humidity": 51.8
+    },
+    {
+      "id": 156,
+      "timestamp": "2026-12-06T04:30:00",
+      "temperatureC": 17.4,
+      "humidity": 52.1
+    },
+    {
+      "id": 157,
+      "timestamp": "2026-12-06T05:00:00",
+      "temperatureC": 17.6,
+      "humidity": 52.2
+    },
+    {
+      "id": 158,
+      "timestamp": "2026-12-06T05:30:00",
+      "temperatureC": 17.5,
+      "humidity": 49.0
+    },
+    {
+      "id": 159,
+      "timestamp": "2026-12-06T06:00:00",
+      "temperatureC": 17.3,
+      "humidity": 52.6
+    },
+    {
+      "id": 160,
+      "timestamp": "2026-12-06T06:30:00",
+      "temperatureC": 17.3,
+      "humidity": 47.8
+    },
+    {
+      "id": 161,
+      "timestamp": "2026-12-06T07:00:00",
+      "temperatureC": 17.0,
+      "humidity": 48.4
+    }
+  ]
+}
